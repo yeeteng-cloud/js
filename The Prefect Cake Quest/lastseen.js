@@ -10,11 +10,12 @@ class lastseen extends Phaser.Scene {
     this.load.image("lastseenPage", "assets/lastseen-07.png");
 
     // Ending music (assets/lastseen.mp3)
-    this.load.audio("lastseenSnd", "assets/lastseen.mp3");
+    this.load.audio("lastseenSnd", "assets/lastseen.mp4");
   }
 
   create() {
     console.log("*** lastseen ");
+    
 
     // Stop the background music, but only if it was created in game.js
     if (typeof global_bg_music !== "undefined" && global_bg_music) {
